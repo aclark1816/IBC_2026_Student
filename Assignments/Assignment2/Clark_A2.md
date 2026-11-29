@@ -1,4 +1,4 @@
-### Assignment #2 Solutions
+# Assignment #2 Solutions
 ## The following Markdown file displays the solutions to all homework problems listed. Additional supplementary script files are also included in this folder, and will be referenced when applicable.
 
 ## Q1: Loaded Dice Problem
