@@ -1,5 +1,5 @@
 # Assignment #2 Solutions
-## The following Markdown file displays the solutions to all homework problems listed. Additional supplementary script files are also included in this folder, and will be referenced when applicable.
+## The following Markdown file displays the solutions to all homework problems listed. Additional supplementary script files are also included in this folder and will be referenced when applicable.
 
 ## Q1: Loaded Dice Problem
 ### The following answers simulate weighted and unweighted dice rolls.
@@ -38,7 +38,7 @@ probs
 ### This file is saved into this folder as "A2_Q1A_Response.R" and displays the sums of two unbiased dice rolls over the course of 100,000 simulations. A two_dice_roll function was created, which encapsulated a "dice_sums" vector. This vector was gradually populated by 100,000 iterations of running 2 dice rolls in a for loop. The probability of each dice roll occurrence was calculated based on the proportion of each result in the 100,000 simulations that were run.
 
 ### Example Output:
-<img width="668" height="49" alt="image" src="https://github.com/user-attachments/assets/f4bb2556-4cd9-44b4-987d-789f2e388c9a" />
+<img width="665" height="51" alt="image" src="https://github.com/user-attachments/assets/5e5aaef8-1455-4da0-9839-5d92482e4059" />
 
 ## Part B: "Use your function from point A to calculate the probability of the dice adding to exactly 7, less than 7, and more than 7."
 
@@ -93,6 +93,7 @@ p_more_7
 ### Answering this prompt requires the code from the previous prompt, with the inclusion of individual variables that simply quantify the proportions of each dice roll. These calculations are performed via the "sums" variable, which is identified by the table heading established previously. This file is saved as "A2_Q1B_Response.R" in this folder.
 
 ### Example Output:
-<img width="649" height="317" alt="image" src="https://github.com/user-attachments/assets/f2246003-ec61-4a60-9b4d-a5b49658ca4a" />
+<img width="646" height="316" alt="image" src="https://github.com/user-attachments/assets/9eed41b0-9706-4b71-aea1-200306ee0d87" />
+
 
 
