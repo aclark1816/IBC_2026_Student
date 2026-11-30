@@ -152,10 +152,12 @@ streak_chance <- (p_less_7)*(p_less_7)*(p_less_7)*(as.numeric(p_exact_7))*(as.nu
 as.numeric(streak_chance)
 ```
 
-### Answering this prompt required the code from the previous two prompts, with a simple adjustment for calculating the odds of a particular dice roll occurring. From a simulation, an expected probability of 0.002 was determined (from multiplying the individual odds of each dice roll occurring). Therefore, this is within the significance threshold, which is often standardized as 0.05, meaning that the null hypothesis that the dice game was fair was rejected.
+### Answering this prompt required the code from the previous two prompts, with a simple adjustment for calculating the odds of a particular dice roll occurring. From a simulation, an expected probability of 0.002 was determined (from multiplying the individual odds of each dice roll occurring). Therefore, this is within the significance threshold, which is often standardized as 0.05, meaning that the null hypothesis that the dice game was fair was rejected. The file containing this code is listed as "A2_Q1C_Response.R" in this folder.
 
 ### Example Output:
 <img width="380" height="59" alt="image" src="https://github.com/user-attachments/assets/eda9866c-cf41-4e24-ac14-a50bfda97a95" />
 
-
+## Q2: Calculating Final Grades
+### The following prompts concern calculating a final grade.
+## Part A: "Write an R function that calculates the final grade out of 100 for a single student."
 
